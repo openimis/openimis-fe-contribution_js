@@ -17,7 +17,7 @@ vi.mock("@openimis/fe-core", async () => ({
 
 const actions = await import("./actions");
 
-const mm = { getProjection: (key) => `{${key}}` };
+const mm = { getProjection: (key) => `{${key}}`, getRef: () => undefined };
 
 const query = (result) => result.payload.replace(/\s+/g, " ");
 const input = (contribution) => actions.formatContributionGQL(mm, contribution).replace(/\s+/g, " ").trim();

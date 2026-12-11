@@ -5,6 +5,7 @@ import {
 
 vi.mock("@openimis/fe-core", async () => ({
   FormattedMessage: (await vi.importActual("@openimis/fe-core/components/generics/FormattedMessage")).default,
+  injectIntl: (await vi.importActual("@openimis/fe-core/helpers/i18n")).injectIntl,
 }));
 
 const { default: SaveContributionDialog } = await import("./SaveContributionDialog");
